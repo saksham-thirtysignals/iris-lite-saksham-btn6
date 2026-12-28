@@ -1,0 +1,21 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "iris-lite-saksham-btn6",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-11",
+	"compatibility_flags": ["nodejs_compat"],
+	"browser": { "binding": "BROWSER", "remote": true },
+	"worker_loaders": [{ "binding": "LOADER" }],
+	"workers_dev": true,
+	"preview_urls": true,
+	"durable_objects": {
+		"bindings": [
+			{ "name": "IRIS_CHANNEL", "class_name": "IrisChannel" },
+			{ "name": "IRIS_WORKSPACE", "class_name": "IrisWorkspace" }
+		]
+	},
+	"migrations": [
+		{ "tag": "v1", "new_sqlite_classes": ["IrisChannel", "IrisWorkspace"] }
+	],
+	"ai": { "binding": "AI" }
+}

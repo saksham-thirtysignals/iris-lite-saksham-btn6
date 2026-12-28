@@ -1,0 +1,2 @@
+# Your Iris password. Run `openssl rand -base64 32` and paste the result, or set a strong password of your own.
+IRIS_API_TOKEN=

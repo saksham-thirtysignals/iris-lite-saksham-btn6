@@ -1,0 +1,22 @@
+{
+	"name": "iris-lite-saksham-btn6",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"deploy": "node deploy.mjs"
+	},
+	"dependencies": {
+		"@irisworks/iris-lite": "file:./irisworks-iris-lite-0.1.0.tgz"
+	},
+	"devDependencies": {
+		"wrangler": "^4.173.1"
+	},
+	"cloudflare": {
+		"bindings": {
+			"IRIS_API_TOKEN": {
+				"description": "Choose a strong password, or run `openssl rand -base64 32`. You'll need it once more after deploying."
+			}
+		}
+	}
+}
